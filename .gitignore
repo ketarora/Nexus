@@ -34,3 +34,5 @@ ui-debug.log
 *.log
 .env
 *.secrets
+
+node_modules/
